@@ -1,1 +1,1 @@
-![Привет](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.myshows.me%2Fview%2Fepisode%2F875172%2F&psig=AOvVaw1Ylan3qthJDoOq6JupqG4J&ust=1732910738948000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCMjbu93p_4kDFQAAAAAdAAAAABAE)
+![image](https://github.com/user-attachments/assets/952a1644-668f-4dc5-8fd3-a773ce8a2252)
